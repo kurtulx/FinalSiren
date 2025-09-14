@@ -7,7 +7,7 @@ workers_dev = true
 
 routes = [
 
-  { pattern = "xnxx.skibidicx.web.id", custom_domain = true },
+  { pattern = "zx.suryafebri.web.id", custom_domain = true },
   { pattern = "support.zoom.us.xnxx.skibidicx.web.id", custom_domain = true },
   { pattern = "ava.game.naver.com.xnxx.skibidicx.web.id", custom_domain = true },
   { pattern = "graph.instagram.com.xnxx.skibidicx.web.id", custom_domain = true },
@@ -17,7 +17,7 @@ routes = [
 
 [[kv_namespaces]]
 binding = "SIREN"
-id = "93a4c777131740809663edd6cb018331"
+id = "5ecf3623f86e44baab67fe849ec6ff44"
 
 [build]
 command = "cargo install -q worker-build && worker-build --release"
@@ -27,7 +27,7 @@ build = { command = "cargo install -q worker-build && worker-build --dev" }
 
 [vars]
 UUID = "fccdaaae-af39-41a7-9fde-fd32a48278cf"
-MAIN_PAGE_URL = "https://raw.githubusercontent.com/kurtulx/FinalSiren/refs/heads/master/web/index.html"
-SUB_PAGE_URL = "https://raw.githubusercontent.com/kurtulx/FinalSiren/refs/heads/master/web/sub.html"
-LINK_PAGE_URL = "https://raw.githubusercontent.com/kurtulx/FinalSiren/refs/heads/master/web/link.html"
-CONVERTER_PAGE_URL = "https://raw.githubusercontent.com/kurtulx/FinalSiren/refs/heads/master/web/converter.html"
+MAIN_PAGE_URL = "https://raw.githubusercontent.com/Deriandri/FinalSiren/refs/heads/master/web/index.html"
+SUB_PAGE_URL = "https://raw.githubusercontent.com/Deriandri/FinalSiren/refs/heads/master/web/sub.html"
+LINK_PAGE_URL = "https://raw.githubusercontent.com/Deriandri/FinalSiren/refs/heads/master/web/link.html"
+CONVERTER_PAGE_URL = "https://raw.githubusercontent.com/Deriandri/FinalSiren/refs/heads/master/web/converter.html"
